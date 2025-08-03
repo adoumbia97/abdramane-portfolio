@@ -1,0 +1,85 @@
+{
+  "personal": {
+    "name": "Abdramane Doumbia",
+    "title": "Data Scientist & GIS Specialist",
+    "email": "contact@example.com",
+    "phone": "+1 (555) 123-4567",
+    "location": "Your City, Country",
+    "bio": "Experienced data scientist and GIS specialist with expertise in cloud technologies, geospatial analysis, and machine learning. Passionate about leveraging data to solve complex problems and drive informed decision-making.",
+    "linkedin": "https://linkedin.com/in/yourprofile",
+    "github": "https://github.com/yourprofile"
+  },
+  "skills": {
+    "technical": [
+      "Python", "R", "SQL", "JavaScript", "TypeScript",
+      "AWS", "Azure", "GCP", "Docker", "Kubernetes",
+      "ArcGIS", "QGIS", "PostGIS", "Leaflet", "Mapbox",
+      "Machine Learning", "Deep Learning", "TensorFlow", "PyTorch",
+      "Data Visualization", "Tableau", "Power BI", "D3.js"
+    ],
+    "certifications": [
+      "AWS Certified Solutions Architect",
+      "Google Cloud Professional Data Engineer",
+      "Microsoft Azure Data Scientist Associate"
+    ]
+  },
+  "education": [
+    {
+      "degree": "Master of Science in Data Science",
+      "institution": "University Name",
+      "year": "2020",
+      "location": "City, Country"
+    },
+    {
+      "degree": "Bachelor of Science in Geography",
+      "institution": "University Name",
+      "year": "2018",
+      "location": "City, Country"
+    }
+  ],
+  "experience": [
+    {
+      "title": "Senior Data Scientist",
+      "company": "Tech Company",
+      "period": "2022 - Present",
+      "location": "City, Country",
+      "description": "Lead data science initiatives and develop machine learning models for business optimization.",
+      "achievements": [
+        "Improved model accuracy by 25%",
+        "Reduced processing time by 40%",
+        "Led team of 5 data scientists"
+      ]
+    },
+    {
+      "title": "GIS Analyst",
+      "company": "Consulting Firm",
+      "period": "2020 - 2022",
+      "location": "City, Country",
+      "description": "Performed geospatial analysis and developed mapping solutions for various clients.",
+      "achievements": [
+        "Completed 50+ mapping projects",
+        "Developed automated workflows",
+        "Trained junior analysts"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "Climate Data Analysis Platform",
+      "description": "Interactive web platform for analyzing climate data using machine learning",
+      "technologies": ["Python", "React", "AWS", "PostgreSQL"],
+      "image": "/images/project1.jpg",
+      "github": "https://github.com/yourprofile/project1",
+      "demo": "https://demo-link.com",
+      "featured": true
+    },
+    {
+      "title": "Urban Planning GIS Tool",
+      "description": "GIS application for urban planning and development analysis",
+      "technologies": ["ArcGIS", "Python", "JavaScript", "PostGIS"],
+      "image": "/images/project2.jpg",
+      "github": "https://github.com/yourprofile/project2",
+      "featured": true
+    }
+  ]
+}
